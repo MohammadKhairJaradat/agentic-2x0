@@ -1,0 +1,5 @@
+.env
+index.html
+**/index.html
+__pycache__/
+*.pyc
